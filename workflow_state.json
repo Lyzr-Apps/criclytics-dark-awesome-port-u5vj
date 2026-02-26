@@ -1,0 +1,11 @@
+{
+  "agents": [
+    { "name": "AI Player Comparison Agent", "agent_id": "69a0816fc9337a58e0536715" },
+    { "name": "AI Playing XI Agent", "agent_id": "69a0816f3d02513103740066" },
+    { "name": "Toss Decision Agent", "agent_id": "69a0816f5fbdce87bf6e7354" },
+    { "name": "Match Intelligence Agent", "agent_id": "69a081703d02513103740068" },
+    { "name": "Scenario Simulation Agent", "agent_id": "69a081709bccfa077df996f3" },
+    { "name": "Opposition Blueprint Agent", "agent_id": "69a081709bccfa077df996f5" },
+    { "name": "Risk & Workload Agent", "agent_id": "69a0817020f2d8662ce27ae4" }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "agent_name": "Toss Decision Agent",
+  "agent_id": "69a0816f5fbdce87bf6e7354",
+  "description": "Calculates win probability for batting vs bowling first based on historical venue data, pitch behavior, dew factor, and match context.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "bat_first_probability": "string",
+    "bowl_first_probability": "string",
+    "recommendation": "string",
+    "detailed_reasoning": "string",
+    "venue_history": "string",
+    "risk_factors_bat_first": "string",
+    "risk_factors_bowl_first": "string"
+  },
+  "example_response": {
+    "bat_first_probability": "sample string",
+    "bowl_first_probability": "sample string",
+    "recommendation": "sample string",
+    "detailed_reasoning": "sample string",
+    "venue_history": "sample string",
+    "risk_factors_bat_first": "sample string",
+    "risk_factors_bowl_first": "sample string"
+  }
+}

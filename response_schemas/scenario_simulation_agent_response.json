@@ -1,0 +1,26 @@
+{
+  "agent_name": "Scenario Simulation Agent",
+  "agent_id": "69a081709bccfa077df996f3",
+  "description": "Simulates specific match situations and recommends batting order adjustments, optimal bowling rotations, and phase strategy insights.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "batting_order_adjustments": "string",
+    "bowling_rotation": "string",
+    "phase_strategy": "string",
+    "win_probability": "string",
+    "key_turning_points": "string",
+    "risk_reward_analysis": "string",
+    "overall_recommendation": "string"
+  },
+  "example_response": {
+    "batting_order_adjustments": "sample string",
+    "bowling_rotation": "sample string",
+    "phase_strategy": "sample string",
+    "win_probability": "sample string",
+    "key_turning_points": "sample string",
+    "risk_reward_analysis": "sample string",
+    "overall_recommendation": "sample string"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "agent_name": "Opposition Blueprint Agent",
+  "agent_id": "69a081709bccfa077df996f5",
+  "description": "Analyzes opponent key players highlighting dismissal modes, strike rate drop zones, dot-ball pressure thresholds, and generates tactical bowling and field-setting suggestions.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "key_players_analysis": [
+      {
+        "player_name": "string",
+        "dismissal_modes": "string",
+        "strike_rate_drop_zones": "string",
+        "dot_ball_threshold": "string",
+        "bowling_tactics": "string",
+        "field_settings": "string"
+      }
+    ],
+    "overall_game_plan": "string",
+    "bowling_strategy": "string",
+    "fielding_adjustments": "string",
+    "pressure_building": "string"
+  },
+  "example_response": {
+    "key_players_analysis": [
+      {
+        "player_name": "sample string",
+        "dismissal_modes": "sample string",
+        "strike_rate_drop_zones": "sample string",
+        "dot_ball_threshold": "sample string",
+        "bowling_tactics": "sample string",
+        "field_settings": "sample string"
+      }
+    ],
+    "overall_game_plan": "sample string",
+    "bowling_strategy": "sample string",
+    "fielding_adjustments": "sample string",
+    "pressure_building": "sample string"
+  }
+}

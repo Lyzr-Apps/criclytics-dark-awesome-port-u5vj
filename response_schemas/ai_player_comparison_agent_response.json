@@ -1,0 +1,44 @@
+{
+  "agent_name": "AI Player Comparison Agent",
+  "agent_id": "69a0816fc9337a58e0536715",
+  "description": "Analyzes and compares multiple selected players across role-specific stats, format performance, consistency index, risk factor, impact percentage, and situational metrics. Generates side-by-side comparison with tactical recommendation based on context filters.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "comparison_table": [
+      {
+        "player_name": "string",
+        "role": "string",
+        "format_stats": "string",
+        "consistency_index": "string",
+        "risk_factor": "string",
+        "impact_percentage": "string",
+        "situational_performance": "string",
+        "strengths": "string",
+        "weaknesses": "string"
+      }
+    ],
+    "tactical_recommendation": "string",
+    "best_fit_player": "string",
+    "reasoning": "string"
+  },
+  "example_response": {
+    "comparison_table": [
+      {
+        "player_name": "sample string",
+        "role": "sample string",
+        "format_stats": "sample string",
+        "consistency_index": "sample string",
+        "risk_factor": "sample string",
+        "impact_percentage": "sample string",
+        "situational_performance": "sample string",
+        "strengths": "sample string",
+        "weaknesses": "sample string"
+      }
+    ],
+    "tactical_recommendation": "sample string",
+    "best_fit_player": "sample string",
+    "reasoning": "sample string"
+  }
+}

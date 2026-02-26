@@ -1,0 +1,48 @@
+{
+  "agent_name": "AI Playing XI Agent",
+  "agent_id": "69a0816f3d02513103740066",
+  "description": "Generates the most balanced Playing XI based on selected format, team roster, opponent, venue, pitch type, and weather conditions.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "primary_xi": [
+      {
+        "position": "string",
+        "player_name": "string",
+        "role": "string",
+        "justification": "string"
+      }
+    ],
+    "bench_players": [
+      {
+        "player_name": "string",
+        "role": "string",
+        "reason": "string"
+      }
+    ],
+    "tactical_tradeoffs": "string",
+    "alternative_xi_bat_first": "string",
+    "alternative_xi_bowl_first": "string"
+  },
+  "example_response": {
+    "primary_xi": [
+      {
+        "position": "sample string",
+        "player_name": "sample string",
+        "role": "sample string",
+        "justification": "sample string"
+      }
+    ],
+    "bench_players": [
+      {
+        "player_name": "sample string",
+        "role": "sample string",
+        "reason": "sample string"
+      }
+    ],
+    "tactical_tradeoffs": "sample string",
+    "alternative_xi_bat_first": "sample string",
+    "alternative_xi_bowl_first": "sample string"
+  }
+}

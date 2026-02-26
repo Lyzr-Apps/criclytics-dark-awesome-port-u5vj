@@ -1,0 +1,28 @@
+{
+  "agent_name": "Risk & Workload Agent",
+  "agent_id": "69a0817020f2d8662ce27ae4",
+  "description": "Evaluates player injury history, overs bowled across 30/60/90 day windows, workload intensity, performance dips before injuries, and predicts risk windows.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "workload_intensity": "string",
+    "injury_risk_percentage": "string",
+    "injury_timeline": "string",
+    "performance_dip_indicators": "string",
+    "predicted_risk_windows": "string",
+    "workload_recommendations": "string",
+    "rest_period_suggestion": "string",
+    "overall_assessment": "string"
+  },
+  "example_response": {
+    "workload_intensity": "sample string",
+    "injury_risk_percentage": "sample string",
+    "injury_timeline": "sample string",
+    "performance_dip_indicators": "sample string",
+    "predicted_risk_windows": "sample string",
+    "workload_recommendations": "sample string",
+    "rest_period_suggestion": "sample string",
+    "overall_assessment": "sample string"
+  }
+}

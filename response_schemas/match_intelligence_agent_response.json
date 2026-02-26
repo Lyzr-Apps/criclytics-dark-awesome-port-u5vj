@@ -1,0 +1,34 @@
+{
+  "agent_name": "Match Intelligence Agent",
+  "agent_id": "69a081703d02513103740068",
+  "description": "Performs pitch analysis including historical average scores, seam vs spin wicket split, boundary dimension impact, par score prediction, and phase scoring trends.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "avg_first_innings_score": "string",
+    "avg_second_innings_score": "string",
+    "seam_wicket_percentage": "string",
+    "spin_wicket_percentage": "string",
+    "boundary_dimensions": "string",
+    "par_score": "string",
+    "powerplay_trends": "string",
+    "middle_overs_trends": "string",
+    "death_overs_trends": "string",
+    "key_venue_factors": "string",
+    "recommended_composition": "string"
+  },
+  "example_response": {
+    "avg_first_innings_score": "sample string",
+    "avg_second_innings_score": "sample string",
+    "seam_wicket_percentage": "sample string",
+    "spin_wicket_percentage": "sample string",
+    "boundary_dimensions": "sample string",
+    "par_score": "sample string",
+    "powerplay_trends": "sample string",
+    "middle_overs_trends": "sample string",
+    "death_overs_trends": "sample string",
+    "key_venue_factors": "sample string",
+    "recommended_composition": "sample string"
+  }
+}
